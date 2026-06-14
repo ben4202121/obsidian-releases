@@ -33203,7 +33203,7 @@
   {
       "id": "buddybridge",
       "name": "BuddyBridge",
-      "author": "BuddyBridge",
+      "author": "ben4202121",
       "description": "Chat with WorkBuddy/CodeBuddy AI inside Obsidian. Multi-turn conversation, streaming output, thinking process visualization.",
       "repo": "ben4202121/buddybridge"
   }
