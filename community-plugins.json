@@ -33199,5 +33199,12 @@
     "author": "Ergo ProcC",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Right-click any selected word to look it up on dict.cc (German English). Shows bilingual translation tables in a sidebar with misspelling suggestions.",
     "repo": "procc99/dictcc-sidebar"
+  },
+  {
+      "id": "buddybridge",
+      "name": "BuddyBridge",
+      "author": "BuddyBridge",
+      "description": "Chat with WorkBuddy/CodeBuddy AI inside Obsidian. Multi-turn conversation, streaming output, thinking process visualization.",
+      "repo": "ben4202121/buddybridge"
   }
 ]
